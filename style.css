@@ -1,0 +1,117 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f2ebe3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    display: flex;
+    max-width: 600px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Section */
+.card-image img {
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Content Section */
+.card-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.category {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #6c7289;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #1c232b;
+}
+
+.description {
+    font-size: 14px;
+    color: #6c7289;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Price */
+.price-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.new-price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #3c8067;
+    margin-right: 15px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #6c7289;
+    font-size: 14px;
+}
+
+/* Button */
+.btn {
+    background-color: #3c8067;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1a4032;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        max-width: 350px;
+    }
+
+    .card-image img {
+        width: 100%;
+        height: 250px;
+    }
+}
